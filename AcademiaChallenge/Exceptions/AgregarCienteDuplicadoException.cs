@@ -2,7 +2,7 @@
 
 namespace AcademiaChallenge.Exceptions
 {
-    public class AgregarCienteDuplicadoException: FacturaException
+    public class AgregarCienteDuplicadoException : FacturaException
     {
     }
 }
