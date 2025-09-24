@@ -36,7 +36,7 @@ namespace AcademiaChallenge
         /// <summary>
         /// Agrega en el registro de clientes del negocio un cliente con los datos enviados por parámetro.
         /// </summary>
-        /// <param name="codigoClienter"></param>
+        /// <param name="codigoCliente"></param>
         /// <param name="razonSocialCliente"></param>
         /// <param name="porcentajeImpuestos"></param>
         public void AgregarCliente(string codigoCliente, string razonSocialCliente, double porcentajeImpuestos)
@@ -73,7 +73,7 @@ namespace AcademiaChallenge
                 {
                     Numero = renglones.Single().numeroRenglon,
                     CodigoArticulo = renglones.Single().codigoArticulo,
-                    DescripcionArticuto = renglones.Single().descripcionArticulo,
+                    DescripcionArticulo = renglones.Single().descripcionArticulo,
                     CantidadPedida = renglones.Single().cantidadPedida,
                     PrecioUnitario = renglones.Single().precioUnitario,
                     PrecioTotal = renglones.Single().precioTotal
@@ -121,8 +121,8 @@ namespace AcademiaChallenge
                 Renglones = [ new()
                 {
                     Numero = Pedidos.Single().Renglones.Single().Numero,
-                    CodigoArticuto = Pedidos.Single().Renglones.Single().CodigoArticulo,
-                    DescripcionArticuto = Pedidos.Single().Renglones.Single().DescripcionArticuto,
+                    CodigoArticulo = Pedidos.Single().Renglones.Single().CodigoArticulo,
+                    DescripcionArticulo = Pedidos.Single().Renglones.Single().DescripcionArticulo,
                     Cantidad = Pedidos.Single().Renglones.Single().CantidadPedida,
                     PrecioUnitario = Pedidos.Single().Renglones.Single().PrecioUnitario,
                     PrecioTotal = Pedidos.Single().Renglones.Single().PrecioTotal
