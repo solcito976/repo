@@ -19,7 +19,7 @@
   Para resolver este ejercicio, realiza un **fork** del repositorio en un repositorio privado. Asegúrate de asignar el rol de **reporter** al usuario `AxoftTango`, para que podamos acceder y revisar tu trabajo.
 
   La evaluación se llevará a cabo sobre la rama `main` de tu fork, así que asegúrate de que todo el código esté actualizado y funcionando correctamente en dicha rama.
-  
+
 
 ### Aclaraciones
 
@@ -31,7 +31,7 @@ La solución está creada utilizando **Visual Studio**, aunque también podés u
 
 #### Lenguaje de programación
 
-El lenguaje de programación del desafío es **C#**. La evaluación del challenge se focalizará en la lógica, técnicas de programación, patrones de diseño, y metodologías aplicadas mas que en uso del lenguaje.
+El lenguaje de programación del desafío es **C#**. La evaluación del challenge se focalizará en la lógica, técnicas de programación, patrones de diseño, y metodologías aplicadas mas que en el uso del lenguaje.
 
 #### Buenas prácticas en código
 
@@ -75,20 +75,20 @@ Es necesario mejorar la implementación para que resuelva mas casos.
 En todo sistema es clave que los datos estén siempre consistentes. Para esto se implementan validaciones que se ejecutan antes de hacer cualquier modificacion de datos.
 Se da implementada ya la validación de cliente duplicado, con su unittest que verifica el correcto funcionamiento.
 
-Se pide agregar el resto de validaciones de consistena
+Se pide agregar el resto de validaciones de consisencia
 
-- Al agregar clientes
+- Al agregar clientes:
 - - No se puede agregar el mismo cliente mas de 1 vez.
 - - No se pueden tener dos clientes con el mismo código.
 - - No se pueden tener dos clientes con la misma descripción.
-- Al agregar pedidos
+- Al agregar pedidos:
 - - La numeración de los pedidos comienza en 1 y es correlativa, sin saltearse números.
 - - El cliente debe existir, y los datos del pedido deben ser consistentes con los datos preexistentes del cliente.
 - - Los renglones no pueden tener artículos repetidos.
 - - Las cantidades pedidas de cada renglón de pedido tienen que tener sentido.
 - - Los artículos se identifican de forma unívoca según su codigo, validar que un mismo artículo siempre tenga mismo código, descripción y precio unitario.
 - - Los totales de cada renglón de pedido deben estar correctos.
-- Al agregar un recibo
+- Al agregar un recibo:
 - - La numeración de los recibos comienza en 1 y es correlativa, sin saltearse números.
 - - El cliente debe existir, y los datos del recibo deben ser consistentes con los datos preexistentes del cliente.
 - ¿ Faltan validaciones de consistencia ?

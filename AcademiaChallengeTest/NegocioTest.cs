@@ -8,7 +8,7 @@ namespace AcademiaChallengeTest
     public class NegocioTest
     {
         #region valores para testear
-        private const string codigoCliente1 = "codigoClienter1";
+        private const string codigoCliente1 = "codigoCliente1";
         private const string razonSocialCliente1 = "razonSocialCliente1";
         private const double porcentajeImpuestoCliente1 = 0.1;
         private const string codigoArticulo1 = "codigoArticulo1";
@@ -41,8 +41,8 @@ namespace AcademiaChallengeTest
             Assert.AreEqual(razonSocialCliente1, factura.RazonSocialCliente);
             Assert.AreEqual(1, factura.Renglones.Count);
             Assert.AreEqual(1, factura.Renglones.Single().Numero);
-            Assert.AreEqual(codigoArticulo1, factura.Renglones.Single().CodigoArticuto);
-            Assert.AreEqual(descripcionArticulo1, factura.Renglones.Single().DescripcionArticuto);
+            Assert.AreEqual(codigoArticulo1, factura.Renglones.Single().CodigoArticulo);
+            Assert.AreEqual(descripcionArticulo1, factura.Renglones.Single().DescripcionArticulo);
             Assert.AreEqual(cantidadPedida1, factura.Renglones.Single().Cantidad);
             Assert.AreEqual(precioUnitario1, factura.Renglones.Single().PrecioUnitario);
             Assert.AreEqual(precioTotal1, factura.Renglones.Single().PrecioTotal);
