@@ -75,7 +75,7 @@ Es necesario mejorar la implementación para que resuelva mas casos.
 En todo sistema es clave que los datos estén siempre consistentes. Para esto se implementan validaciones que se ejecutan antes de hacer cualquier modificacion de datos.
 Se da implementada ya la validación de cliente duplicado, con su unittest que verifica el correcto funcionamiento.
 
-Se pide agregar el resto de validaciones de consisencia
+Se pide agregar el resto de validaciones de consistencia
 
 - Al agregar clientes:
 - - No se puede agregar el mismo cliente mas de 1 vez.
